@@ -20,7 +20,7 @@
         
         while($row = $posts->fetch(PDO::FETCH_ASSOC)){
             extract($row);
-            $post_itiem = array(
+            $post_item = array(
                 'id' => $id,
                 'title' => $title,
                 'body' => html_entity_decode($body),
